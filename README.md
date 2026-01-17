@@ -1,4 +1,4 @@
-# Rental Agreement Metadata Extractor (AI/ML)
+# Rental Agreement Metadata Extraction (AI/ML)
 
 ## 1. Project Overview
 The **Legal Metadata Extractor** is an AI-powered tool designed to automatically extract key metadata from legal agreements, irrespective of formatting or template.  
@@ -104,4 +104,5 @@ A **Hit** is determined based on a similarity threshold per field:
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract)  
 - [Sentence Transformers](https://www.sbert.net/)  
 - Model: `all-MiniLM-L6-v2`  
+
 
